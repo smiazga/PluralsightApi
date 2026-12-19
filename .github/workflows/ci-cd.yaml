@@ -46,7 +46,7 @@ jobs:
       run: dotnet publish "PluralsightApi.Web/PluralsightApi.Web.csproj" -c Release -o ./publish --self-contained -r linux-x64
 
     - name: Zip Artifact
-      run: 
+      run: |
         cd ./publish
         zip -r ../app.zip .
 
