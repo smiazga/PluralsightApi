@@ -1,5 +1,4 @@
-﻿using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 using PluralsightApi.Web.Models;
 using PluralsightApi.Web.Services;
 
@@ -25,7 +24,7 @@ namespace PluralsightApi.Web.Controllers
                 return NotFound();
             }
 
-            return inventory
+            return inventory;
         }
 
         [HttpGet("")]
